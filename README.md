@@ -2,6 +2,7 @@
 ### Table of Contents
 - [Project Overview](#Project-Overview)
 - [Problem Statement](#problem-statement)
+- [Project Objective](#Project-Objective)
 - [The Data](#the-data)
 - [Tools](#tools)
 - [Data Preparation](#data-preparation)
@@ -14,8 +15,39 @@
 
 
 ### Project Overview
-This project presents an analysis of Month-to-Date (MTD) Beverage Sales Performance, focusing on evaluating sales results, monitoring target achievement, and assessing the productivity of the sales team.
+This project presents an analysis of Month-to-Date (MTD) Beverage (Lucozade & Ribenna) Sales Performance, focusing on evaluating sales results, monitoring target achievement, and assessing the productivity of the sales team.
 The analysis examines sales value and volume, account-level contributions, target performance, and individual sales representative productivity to provide a clear understanding of business performance within the reporting period.
 Through data cleaning, transformation, analysis, and interactive dashboard development, the project converts raw sales data into structured and reliable information, making it easier to track performance, identify gaps, and understand the factors influencing sales outcomes.
 The dashboard serves as a performance monitoring and reporting tool, providing relevant insights to support management reviews, improve sales execution, and inform business decisions.
 
+### Problem Statement
+Monitoring sales performance across beverage accounts requires accurate and timely information to understand business progress and identify areas that need attention.
+However, without a structured reporting process, it can be challenging to:
+- Monitor sales performance against assigned targets.
+- Identify high-performing and underperforming sales representatives.
+- Track sales value and volume across accounts.
+- Understand the level of sales team productivity.
+- Identify gaps between expected and actual performance.
+- Provide management with timely insights for decision-making.
+This project addresses these challenges by developing a structured approach to sales performance analysis and visual reporting.
+
+### Project Objective
+The project aims to:
+- Evaluate Month-to-Date (MTD) sales performance across beverage accounts.
+- Measure sales achievement against assigned targets and assess overall target attainment.
+- Analyse sales value and volume to understand sales contributions and performance trends.
+- Assess individual sales representative performance and overall team productivity.
+- Examine account-level performance to identify variations in sales contribution and areas requiring attention.
+- Identify performance gaps and opportunities to improve sales execution.
+- To develop an interactive dashboard that supports performance monitoring, reporting, and informed business decision-making.
+
+### The Data
+The project uses structured sales and performance data extracted from a Sales Force Automation (SFA) platform. The dataset contains information relating to beverage account activities, sales dispatches, outlet creation, sales rep information, sales manager information, as well as distributors information, providing the foundation for analysing sales trends, target achievement, account contributions, and sales team productivity.
+
+### Tools and Technologies
+The following tools were used throughout the project to support data preparation, analysis, and visualisation:
+
+  - Microsoft Excel: Used for initial data inspection, cleaning, and preprocessing.
+  - Power Query: Applied for advanced data cleaning, transformation, and preparation.
+  - Pivot Tables: To summarise data, aggregate key metrics, and analyse sales performance across different categories.
+  - Microsoft Power BI: This is utilised to develop interactive visualisations and dashboards for monitoring sales performance and presenting key insights.
