@@ -18,3 +18,4 @@ This project presents an analysis of Month-to-Date (MTD) Beverage Sales Performa
 The analysis examines sales value and volume, account-level contributions, target performance, and individual sales representative productivity to provide a clear understanding of business performance within the reporting period.
 Through data cleaning, transformation, analysis, and interactive dashboard development, the project converts raw sales data into structured and reliable information, making it easier to track performance, identify gaps, and understand the factors influencing sales outcomes.
 The dashboard serves as a performance monitoring and reporting tool, providing relevant insights to support management reviews, improve sales execution, and inform business decisions.
+
