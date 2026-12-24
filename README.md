@@ -44,7 +44,7 @@ The project aims to:
 ### The Data
 The project uses structured sales and performance data extracted from a Sales Force Automation (SFA) platform. The dataset contains information relating to beverage account activities, sales dispatches, outlet creation, sales rep information, sales manager information, as well as distributors information, providing the foundation for analysing sales trends, target achievement, account contributions, and sales team productivity.
 
-### Tools and Technologies
+### Tools
 The following tools were used throughout the project to support data preparation, analysis, and visualisation:
 
   - Microsoft Excel: Used for initial data inspection, cleaning, and preprocessing.
