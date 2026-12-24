@@ -42,7 +42,7 @@ The project aims to:
 - To develop an interactive dashboard that supports performance monitoring, reporting, and informed business decision-making.
 
 ### The Data
-The project uses structured sales and performance data extracted from a Sales Force Automation (SFA) platform. The dataset contains information relating to beverage account activities, sales dispatches, outlet creation, sales rep information, sales manager information, as well as distributors information, providing the foundation for analysing sales trends, target achievement, account contributions, and sales team productivity.
+The project uses structured sales and performance data extracted from a Sales Force Automation (SFA) platform. The dataset contains information relating to beverage account activities, sales dispatches, outlet creation, sales rep information, sales manager information, distributors information, as well as SKU providing the foundation for analysing sales trends, target achievement, account contributions, and sales team productivity.
 
 ### Tools
 The following tools were used throughout the project to support data preparation, analysis, and visualisation:
@@ -51,3 +51,12 @@ The following tools were used throughout the project to support data preparation
   - Power Query: Applied for advanced data cleaning, transformation, and preparation.
   - Pivot Tables: To summarise data, aggregate key metrics, and analyse sales performance across different categories.
   - Microsoft Power BI: This is utilised to develop interactive visualisations and dashboards for monitoring sales performance and presenting key insights.
+
+### Data Preparation
+The process began with extracting the needed dataset from the Sales Force Automation (SFA) platform, which serves as the primary system used by field sales representatives to record and manage their daily sales activities. The extracted data provided the foundation for assessing beverage sales performance, target achievement, account contributions, and sales team productivity. These 3 distinct dataset were generated Activity dump, Sales dump, and Retailer dump.
+After downloading these dataset, it was then opened in Excel, and various steps were taken to be sure it was ready for analysis.
+
+  - Completeness: Missing records, blank fields and null values were properly checked to ensure that important fields or information are not missing.
+  - Accuracy check: Sales values, quantities and representative details are checked to ensure they are accurate for proper reporting.
+  - Consistency: To check for standardisation of names, dates, SKUs and classifications.
+
