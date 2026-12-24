@@ -60,4 +60,5 @@ After downloading these dataset, it was then opened in Excel, and various steps 
   - Accuracy check: Sales values, quantities and representative details are checked to ensure they are accurate for proper reporting.
   - Consistency: To check for standardisation of names, dates, SKUs and classifications.
   - Validity: Making sure the reporting dates, data types and acceptable field values are valid.
-
+    
+Furthermore, i proceeded by turning each of these dataset into a pivot table for summarizing the important columns, and for aggregating key metrics. For example, i make use of the pivot table to summarize the number of calls made by each reps by getting the sales rep-id, by the distinct count of customer br-id using the Activity dataset. This gives the number of calls made by each reps on a daily basis and this also lead to getting their effective coverage.
