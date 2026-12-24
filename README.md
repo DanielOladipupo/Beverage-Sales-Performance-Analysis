@@ -59,4 +59,5 @@ After downloading these dataset, it was then opened in Excel, and various steps 
   - Completeness: Missing records, blank fields and null values were properly checked to ensure that important fields or information are not missing.
   - Accuracy check: Sales values, quantities and representative details are checked to ensure they are accurate for proper reporting.
   - Consistency: To check for standardisation of names, dates, SKUs and classifications.
+  - Validity: Making sure the reporting dates, data types and acceptable field values are valid.
 
