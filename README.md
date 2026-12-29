@@ -49,8 +49,8 @@ The following tools were used throughout the project to support data preparation
 
   - Microsoft Excel: Used for initial data inspection, cleaning, and preprocessing.
   - Power Query: Applied for advanced data cleaning, transformation, and preparation.
-  - Pivot Tables: To summarise data, aggregate key metrics, and analyse sales performance across different categories.
-  - Microsoft Power BI: This is utilised to develop interactive visualisations and dashboards for monitoring sales performance and presenting key insights.
+  - Pivot Tables: To summarize data, aggregate key metrics, and analyze sales performance across different categories.
+  - Microsoft Power BI: This is utilized to develop interactive visualizations and dashboards for monitoring sales performance and presenting key insights.
 
 ### Data Preparation
 The process began with extracting the needed dataset from the Sales Force Automation (SFA) platform, which serves as the primary system used by field sales representatives to record and manage their daily sales activities. The extracted data provided the foundation for assessing beverage sales performance, target achievement, account contributions, and sales team productivity. These 3 distinct dataset were generated Activity dump, Sales dump, and Retailer dump.
@@ -58,7 +58,9 @@ After downloading these dataset, it was then opened in Excel, and various steps 
 
   - Completeness: Missing records, blank fields and null values were properly checked to ensure that important fields or information are not missing.
   - Accuracy check: Sales values, quantities and representative details are checked to ensure they are accurate for proper reporting.
-  - Consistency: To check for standardisation of names, dates, SKUs and classifications.
+  - Consistency: To check for standardization of names, dates, SKUs and classifications.
   - Validity: Making sure the reporting dates, data types and acceptable field values are valid.
     
 Furthermore, i proceeded by turning each of these dataset into a pivot table for summarizing the important columns, and for aggregating key metrics. For example, i make use of the pivot table to summarize the number of calls made by each reps by getting the sales rep-id, by the distinct count of customer br-id using the Activity dataset. This gives the number of calls made by each reps on a daily basis and this also lead to getting their effective coverage.
+
+After converting all needed dataset for summarization into pivot table, then i proceeded to use formula to bring in result from the summarized pivot table into my prepared automated tracker which shows the tracking KPIs for sales reps, ZSM (Zonal Sales Manager), and ASM (Area Sales Manager). It shows the result that the total KPI result for each sales rep must also be the same for the rep's ASM information, and ZSM information as well. The process is fully automated to ensure consistency across the Reps, ASM, and ZSM tabs of the tracker, with all reported results aligned across the three levels.
