@@ -63,4 +63,8 @@ After downloading these dataset, it was then opened in Excel, and various steps 
     
 Furthermore, i proceeded by turning each of these dataset into a pivot table for summarizing the important columns, and for aggregating key metrics. For example, i make use of the pivot table to summarize the number of calls made by each reps by getting the sales rep-id, by the distinct count of customer br-id using the Activity dataset. This gives the number of calls made by each reps on a daily basis and this also lead to getting their effective coverage.
 
-After converting all needed dataset for summarization into pivot table, then i proceeded to use formula to bring in result from the summarized pivot table into my prepared automated tracker which shows the tracking KPIs for sales reps, ZSM (Zonal Sales Manager), and ASM (Area Sales Manager). It shows the result that the total KPI result for each sales rep must also be the same for the rep's ASM information, and ZSM information as well. The process is fully automated to ensure consistency across the Reps, ASM, and ZSM tabs of the tracker, with all reported results aligned across the three levels.
+After converting the three dataset (Activity Dump, Dispatch Dump, and Retailer Dump) for summarization into pivot table, then i proceeded to use formula to bring in result from the summarized pivot table into my prepared automated tracker which shows the tracking KPIs for sales reps, ZSM (Zonal Sales Manager), and ASM (Area Sales Manager). It shows the result that the total KPI result for each sales rep must also be the same for the rep's ASM information, and ZSM information as well. The process is fully automated to ensure consistency across the Reps, ASM, and ZSM tabs of the tracker, with all reported results aligned across the three levels.
+
+<img width="1825" height="610" alt="image" src="https://github.com/user-attachments/assets/fe326681-3aa8-45db-bc26-600910ca5ac8" />
+
+
