@@ -63,8 +63,19 @@ After downloading these dataset, it was then opened in Excel, and various steps 
     
 Furthermore, i proceeded by turning each of these dataset into a pivot table for summarizing the important columns, and for aggregating key metrics. For example, i make use of the pivot table to summarize the number of calls made by each reps by getting the sales rep-id, by the distinct count of customer br-id using the Activity dataset. This gives the number of calls made by each reps on a daily basis and this also lead to getting their effective coverage.
 
-After converting the three dataset (Activity Dump, Dispatch Dump, and Retailer Dump) for summarization into pivot table, then i proceeded to use formula to bring in result from the summarized pivot table into my prepared automated tracker which shows the tracking KPIs for sales reps, ZSM (Zonal Sales Manager), and ASM (Area Sales Manager). It shows the result that the total KPI result for each sales rep must also be the same for the rep's ASM information, and ZSM information as well. The process is fully automated to ensure consistency across the Reps, ASM, and ZSM tabs of the tracker, with all reported results aligned across the three levels.
+After converting the three dataset (Activity Dump, Dispatch Dump, and Retailer Dump) for summarization into pivot table, then i proceeded to use formula to bring in result from the summarized pivot table into my prepared automated tracker which shows the tracking KPIs for sales reps, ZSM (Zonal Sales Manager), and ASM (Area Sales Manager). It shows the result that the total KPI result for each sales rep must also be the same for the rep's ASM information, and ZSM information as well. The process is fullDy automated to ensure consistency across the Reps, ASM, and ZSM tabs of the tracker, with all reported results aligned across the three levels.
 
-<img width="1825" height="610" alt="image" src="https://github.com/user-attachments/assets/fe326681-3aa8-45db-bc26-600910ca5ac8" />
+<img width="1833" height="576" alt="image" src="https://github.com/user-attachments/assets/b4e8fb22-0850-4498-bdf3-2507476d69f3" />
 
-
+### Key FMCG Terminologies and KPI Definitions
+- SKU (Stock Keeping Unit): A unique identifier used to distinguish a particular product or product variant.
+- Call Made: A sales representative's visit or recorded engagement with a customer or outlet.
+- Productive Call: The proportion of qualifying calls made that result in a productive outcome, that is visit that transformed into sales.
+- FTIC (First Time In Call): This refers to the first recorded check-in made by a sales representative at an assigned outlet during the day. It is used to monitor the representative's first field activity and adherence to the expected reporting time, which is typically before 9:00 a.m.
+- CFT (Customer Facing Time): Customer facing time is the expected daily working hours a sales representative is required to spend in the field, engaging with customers and carrying out assigned sales activities.
+- Universe Target: This means the assigned total outlets each of the sales representative are expected to have in their routes.
+- Universe Actual: Universe Actual or Total Universe is the total number of outlets each sales representative is currently managing within their designated routes.
+- Effective Coverage: Effective Coverage means total unique outlet visit by sales representative within a reporting period, such as Month to Date (MTD).
+- Productive Coverage: Productive coverage is the unique outlet sold into by sales representative within a reporting period, such as Month to Date (MTD).
+- Value Target: This refer to the predetermined monetary sales goal assigned to a sales representative unit within a specified period.
+- Sales Value: This is the total monetary worth of products sold within a specified period, usually calculated by multiplying the quantity of products sold by their respective selling prices.
